@@ -1,4 +1,4 @@
-#Propagation (트랜잭션 전파 속성)
+# Propagation (트랜잭션 전파 속성)
 
 ### 전파 속성의 종류
 
