@@ -1,5 +1,3 @@
-## JPA 
-
 ### JPA란 무엇인가?
 
 ##### JPA(Java Persistence API)는 자바 진영의 ORM 기술 표준이다.
