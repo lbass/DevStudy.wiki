@@ -25,7 +25,7 @@
 ###### &nbsp;&nbsp;&nbsp;&nbsp;unprepeatble read의 한가지 형태로 첫 번째 트랜잭션이 데이터에 쓰기를 하고 커밋을 했는데 다른
 ###### &nbsp;&nbsp;&nbsp;&nbsp;트랜잭션이 같은 데이터에 쓰기를 하고 커밋을 시도하면 앞선 트랜잭션의 결과가 손실된다.
 
-&nbsp;&nbsp;**5. phantom read**
+#### &nbsp;&nbsp;5. phantom read
 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;A 트랜잭션이 같은 쿼리를 두 번 실행 할 경우 그 사이에 B 트랜잭션이 A 트랜잭션의 대상이 되는 데이
 ###### &nbsp;&nbsp;&nbsp;&nbsp;터 영역에 데이터를 추가하거나 삭제하면 그 결과가 달라질 수 있다.
