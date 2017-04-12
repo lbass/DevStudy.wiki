@@ -1,2 +1,2 @@
 
-[트랜잭션](https://github.com/lbass/memo-example/wiki/Transaction)
+[트랜잭션](https://github.com/lbass/DevStudy/wiki/Transaction)
