@@ -22,14 +22,13 @@
 
 #### &nbsp;&nbsp;4. second lost updates problem
 
-###### unprepeatble read의 한가지 형태로 첫 번째 트랜잭션이 데이터에 쓰기를 하고 커밋을 했는데 다른 트랜잭션이
-###### &nbsp;&nbsp;&nbsp;&nbsp;같은 데이터에 쓰기를 하고 커밋을 시도하면 앞선 트랜잭션의 결과가 손실된다.
+###### &nbsp;&nbsp;&nbsp;&nbsp;unprepeatble read의 한가지 형태로 첫 번째 트랜잭션이 데이터에 쓰기를 하고 커밋을 했는데 다른
+###### &nbsp;&nbsp;&nbsp;&nbsp;트랜잭션이 같은 데이터에 쓰기를 하고 커밋을 시도하면 앞선 트랜잭션의 결과가 손실된다.
 
 &nbsp;&nbsp;**5. phantom read**
 
-###### &nbsp;&nbsp;&nbsp;&nbsp;A 트랜잭션이 같은 쿼리를 두 번 실행 할 경우 그 사이에 B 트랜잭션이 A 트랜
-###### &nbsp;&nbsp;&nbsp;&nbsp;잭션의 대상이 되는 데이터 영역에데이터를 추가하거나 삭제하면 그 결과가 달라
-###### &nbsp;&nbsp;&nbsp;&nbsp;질 수 있다.
+###### &nbsp;&nbsp;&nbsp;&nbsp;A 트랜잭션이 같은 쿼리를 두 번 실행 할 경우 그 사이에 B 트랜잭션이 A 트랜잭션의 대상이 되는 데이
+###### &nbsp;&nbsp;&nbsp;&nbsp;터 영역에 데이터를 추가하거나 삭제하면 그 결과가 달라질 수 있다.
 
 <br>
 
@@ -44,10 +43,9 @@
 | O | O | O |
 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;물리적으로 손상된 데이터만 읽지 않도록 트랜잭션을 격리하는 최하위 수준.
-###### &nbsp;&nbsp;&nbsp;&nbsp;다른 트랜잭션에 의해 커밋되지 않은 데이터에 쓰기 작업을 할 수 없다. 하지만
-###### &nbsp;&nbsp;&nbsp;&nbsp;읽기는 가능하다.
-###### &nbsp;&nbsp;&nbsp;&nbsp;어떤 사용자가 A라는 데이터를 B라는 데이터로 변경하는 동안 다른 사용자는 B라
-###### &nbsp;&nbsp;&nbsp;&nbsp;는 아직 완료되지 않은 데이터 B를 읽을 수 있다.
+###### &nbsp;&nbsp;&nbsp;&nbsp;다른 트랜잭션에 의해 커밋되지 않은 데이터에 쓰기 작업을 할 수 없다. 하지만 읽기는 가능하다.
+###### &nbsp;&nbsp;&nbsp;&nbsp;어떤 사용자가 A라는 데이터를 B라는 데이터로 변경하는 동안 다른 사용자는 B라는 아직 완료되지 않은
+###### &nbsp;&nbsp;&nbsp;&nbsp;데이터 B를 읽을 수 있다.
 
 #### &nbsp;&nbsp;2. READ COMMITTED
 
@@ -56,10 +54,10 @@
 | X | O | O |
 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;보통 Default로 사용하는 격리 레벨이다.
-###### &nbsp;&nbsp;&nbsp;&nbsp;Commit된 내역을 읽을 수 있는 상태로, 트랜잭션이 다르더라도 특정 타 트랜잭
-###### &nbsp;&nbsp;&nbsp;&nbsp;션이 Commit을 수행하면 해당 데이터를 Read할 수 있음. unrepeatable 
-###### &nbsp;&nbsp;&nbsp;&nbsp;read가 발생할 수 있다.
-###### &nbsp;&nbsp;&nbsp;&nbsp;예를 들면 A트랜잭션에서 데이터 조회 후 트랜잭션이 유지되는 상황하에 B트랜잭션에서 해당 데이터를 변경하게 되면 A트랜잭션이 유지되고 있다하여도 같은 쿼리에서 다른 결과가 나올 수 있다.  
+###### &nbsp;&nbsp;&nbsp;&nbsp;Commit된 내역을 읽을 수 있는 상태로, 트랜잭션이 다르더라도 특정 타 트랜잭션이 Commit을 수행하
+###### &nbsp;&nbsp;&nbsp;&nbsp;면 해당 데이터를 Read할 수 있음. unrepeatable read가 발생할 수 있다.
+###### &nbsp;&nbsp;&nbsp;&nbsp;예를 들면 A트랜잭션에서 데이터 조회 후 트랜잭션이 유지되는 상황하에 B트랜잭션에서 해당 데이터를 변
+###### &nbsp;&nbsp;&nbsp;&nbsp;경하게 되면 A트랜잭션이 유지되고 있다하여도 같은 쿼리에서 다른 결과가 나올 수 있다.  
 
 #### &nbsp;&nbsp;3. REPEATABLE READ
 
