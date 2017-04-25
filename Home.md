@@ -4,3 +4,5 @@
 [JPA](https://github.com/lbass/DevStudy/wiki/JPA)
 
 [디자인패턴](https://github.com/lbass/DevStudy/wiki/Java-Design-Pattern)
+
+[Thread - Synchronezed](https://github.com/lbass/DevStudy/wiki/Synchronezed)
