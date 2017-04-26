@@ -1,4 +1,4 @@
-## Isolation Level (격리수준)
+### Isolation Level (격리수준)
 
 ### 격리 이슈의 종류
 
