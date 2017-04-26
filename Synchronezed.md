@@ -18,8 +18,8 @@
 ##### &nbsp;&nbsp;&nbsp;&nbsp;printData로 결과를 찍어보면 동시 접근으로 인해 예상과는 다른 엉뚱한 결과를 보여준다.
 ##### &nbsp;&nbsp;&nbsp;&nbsp;스레드들이 동시에 add에 접근을 시도하면서 User의 userNo을 공유하기 때문인데 자세히 보자.
 
-###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. t1(스레드1)이 userNo를 2를 만드는 동시에 t2가 userNo을 증가시켜 3을 만든다.
-###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. t1과 t2는 userInfo에 key 3으로 똑같이 데이터를 담는다.
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.&nbsp;&nbsp;t1(스레드1)이 userNo를 2를 만드는 동시에 t2가 userNo을 증가시켜 3을 만든다.
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.&nbsp;&nbsp;t1과 t2는 userInfo에 key 3으로 똑같이 데이터를 담는다.
 
 ##### &nbsp;&nbsp;&nbsp;&nbsp;이와 같은 현상을 해결하기 위해서는 한번에 하나의 스레드만 자원에 접근이 가능하도록 제한을 해야한다.
 ##### &nbsp;&nbsp;&nbsp;&nbsp;synchronezed 를 User의 add 메소드에 추가하면 간단하게 해결된다.
