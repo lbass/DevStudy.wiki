@@ -7,4 +7,4 @@
 
 [Thread - Synchronezed](https://github.com/lbass/DevStudy/wiki/Synchronezed)
 
-[Java 1.8](https://github.com/lbass/DevStudy/wiki/Java1.8)
+[Java 1.8](https://github.com/lbass/DevStudy/wiki/Java 1.8)
